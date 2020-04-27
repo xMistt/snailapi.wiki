@@ -6,6 +6,6 @@ import snailapi
 snail = snailapi.APIClient()
 ```
 ###### Attributes
-- `cosmetics` - Instance of Cosmetics.
-- `epic` - Instance of EpicEndpoints.
-- `meshes` - Instance of Meshes.
+- `cosmetics` - Instance of [Cosmetics](https://github.com/xMistt/snailapi/wiki/Cosmetics).
+- `epic` - Instance of [EpicEndpoints](https://github.com/xMistt/snailapi/wiki/EpicEndpoints).
+- `meshes` - Instance of [Meshes](https://github.com/xMistt/snailapi/wiki/Meshes).
