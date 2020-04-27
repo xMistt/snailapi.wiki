@@ -11,14 +11,14 @@ snail = snailapi.APIClient()
 - `meshes` - Instance of [Meshes](https://github.com/xMistt/snailapi/wiki/Meshes).
 ___
 ```
-- await snail.get_shop()
+- await snail.get_shop() -> BRShop:
 ```
 Gets a parsed version of the current battle royale shop (updates every day at UTC 0:00).
 ###### Returns
 [BRShop](https://github.com/xMistt/snailapi/wiki/BRShop) object containing featured, daily, specialFeatured and specialDaily.
 ___
 ```
-- await snail.get_aes()
+- await snail.get_aes() -> list:
 ```
 Gets all current dynamic AES keys. Returns None if there is no dynamic aes keys.
 ###### Returns
