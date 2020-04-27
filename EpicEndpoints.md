@@ -1,13 +1,6 @@
 # EpicEndpoints
 ___
 ```
-await snail.cosmetics.get_all_cosmetics_ids() -> list:
-```
-Gets a list of every cosmetics ID.
-###### Returns
-List of all cosmetics IDs.
-___
-```
 await snail.epic.get_catalog() -> list:
 ```
 Gets the catalog data from epic servers.
