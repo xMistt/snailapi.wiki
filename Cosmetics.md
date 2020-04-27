@@ -20,7 +20,7 @@ Gets a list of every cosmetic that falls under a certain query.
 - `type` [str] (Optional) - Type of a cosmetic.
 ###### Raises
 - `InvalidParameters` - If none or more than 1 parameters are provided.
-- `NotFound - If no cosmetics are found matching parameters.
+- `NotFound` - If no cosmetics are found matching parameters.
 ###### Returns
 List of BRCosmetic objects containing information of cosmetics matching parameters.
 ___
