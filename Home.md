@@ -22,6 +22,6 @@ ___
 ```
 Gets all current dynamic AES keys. Returns None if there is no dynamic aes keys.
 ###### Returns
-List containing FortniteAES objects containing dynamic key information.
+List containing [FortniteAES](https://github.com/xMistt/snailapi/wiki/FortniteAES) objects containing dynamic key information.
 ___
 
