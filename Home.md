@@ -15,7 +15,7 @@ ___
 ```
 Gets a parsed version of the current battle royale shop (updates every day at UTC 0:00).
 ###### Returns
-BRShop object containing featured, daily, specialFeatured and specialDaily.
+[BRShop](https://github.com/xMistt/snailapi/wiki/BRShop) object containing featured, daily, specialFeatured and specialDaily.
 ___
 ```
 - await snail.get_aes()
