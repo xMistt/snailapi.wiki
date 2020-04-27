@@ -9,6 +9,7 @@ snail = snailapi.APIClient()
 - `cosmetics` - Instance of [Cosmetics](https://github.com/xMistt/snailapi/wiki/Cosmetics).
 - `epic` - Instance of [EpicEndpoints](https://github.com/xMistt/snailapi/wiki/EpicEndpoints).
 - `meshes` - Instance of [Meshes](https://github.com/xMistt/snailapi/wiki/Meshes).
+___
 ```
 - await snail.get_shop()
 ```
