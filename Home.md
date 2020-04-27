@@ -9,3 +9,9 @@ snail = snailapi.APIClient()
 - `cosmetics` - Instance of [Cosmetics](https://github.com/xMistt/snailapi/wiki/Cosmetics).
 - `epic` - Instance of [EpicEndpoints](https://github.com/xMistt/snailapi/wiki/EpicEndpoints).
 - `meshes` - Instance of [Meshes](https://github.com/xMistt/snailapi/wiki/Meshes).
+- await snail.get_shop()
+```
+Gets a parsed version of the current battle royale shop (updates every day at UTC 0:00).
+###### Returns
+BRShop object containing featured, daily, specialFeatured and specialDaily.
+___
