@@ -33,6 +33,7 @@ ___
 ```
 await snail.epic.get_timeline() -> dict:
 ```
-Gets the timeline/event flag data from epic servers.###### Returns
+Gets the timeline/event flag data from epic servers.
+###### Returns
 Raw timeline response of Epic Games API.
 ___
