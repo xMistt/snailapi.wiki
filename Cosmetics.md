@@ -22,12 +22,12 @@ Gets a list of every cosmetic that falls under a certain query.
 - `InvalidParameters` - If none or more than 1 parameters are provided.
 - `NotFound` - If no cosmetics are found matching parameters.
 ###### Returns
-List of BRCosmetic objects containing information of cosmetics matching parameters.
+List of [BRCosmetic](https://github.com/xMistt/snailapi/wiki/BRCosmetic) objects containing information of cosmetics matching parameters.
 ___
 ```
 await snail.cosmetics.get_all_cosmetics() -> list:
 ```
 Gets a list of every single battle royale cosmetic.
 ###### Returns
-List of all cosmetics that exist in BRCosmetic objects.
+List of all cosmetics that exist in [BRCosmetic](https://github.com/xMistt/snailapi/wiki/BRCosmetic) objects.
 ___
