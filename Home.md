@@ -17,3 +17,11 @@ Gets a parsed version of the current battle royale shop (updates every day at UT
 ###### Returns
 BRShop object containing featured, daily, specialFeatured and specialDaily.
 ___
+```
+- await snail.get_aes()
+```
+Gets all current dynamic AES keys. Returns None if there is no dynamic aes keys.
+###### Returns
+List containing FortniteAES objects containing dynamic key information.
+___
+
